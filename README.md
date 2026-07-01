@@ -42,7 +42,7 @@ https://hub.docker.com/r/adrigimenez92/parcial02-ingsoftware
 ## Instalación
 Clonar el repositorio: 
 ```powershell
-git clone https://github.com/AdriGimenez/parcial02-ingSoftware.git
+git clone https://github.com/AdriGimenez/parcial2-ingSoftware.git
 cd parcial02-ingSoftware
 ```
 
